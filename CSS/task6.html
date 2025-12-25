@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Website</title>
+    <style>
+        /* ---------- Base Styles ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e289e5;
+    color: #333;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+    background: #5a0f56;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/* ---------- Hamburger Menu (UI Only) ---------- */
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 3px;
+}
+
+/* ---------- Hero Section ---------- */
+
+.hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: #e5e7eb;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+}
+
+/* ---------- Cards ---------- */
+
+.cards {
+    display: flex;
+    gap: 1.5rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 250px;
+    background: black;
+    color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+}
+.card img{
+    width:100%;
+    object-fit: cover;
+}
+/* ---------- Footer ---------- */
+footer {
+    background: #5a0f56;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* ============================================================
+   RESPONSIVE BREAKPOINTS
+   ============================================================ */
+
+/* ---------- Mobile (0–600px) ---------- */
+@media (max-width: 600px) {
+
+    .nav-links {
+        display: none;   /* hide menu */
+    }
+
+    .hamburger {
+        display: flex;   /* show hamburger */
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+
+/* ---------- Tablet (600–900px) ---------- */
+@media (min-width: 600px) and (max-width: 900px) {
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .cards {
+        flex-wrap: wrap;
+    }
+}
+
+/* ---------- Desktop (900px+) ---------- */
+@media (min-width: 900px) {
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .cards {
+        flex-direction: row;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo"><b><h2>RESPONSIVE PAGE</h2></b></div>
+
+        <!-- Hamburger icon (UI only) -->
+        <div class="hamburger">
+            <img src="../asset/images-removebg-preview.png" id="hamburger"  alt="">
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <h1>Responsive Layout</h1>
+        
+        <p>Resize the browser to see layout changes.</p>
+    </header>
+
+    <!-- MAIN CONTENT --> 
+    <section class="cards">
+        <div class="card">
+            <h3>Card 1</h3>
+            <img src="../asset/bc.jpg" alt="img">
+            <p>Responsive flexbox card.</p>
+        </div>
+        <div class="card">
+            <h3>Card 2</h3>
+            <img src="../asset/cs.jpg" alt="img">
+            <p>Looks great on all devices.</p>
+        </div>
+        <div class="card">
+            <h3>Card 3</h3>
+            <img src="../asset/dn.jpg" alt="img">
+            <p>Uses media queries.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 MySite. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

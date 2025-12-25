@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        /* Container */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Each product item */
+.product {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Images */
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Text */
+.product p {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+    </style>
+</head>
+<body>
+    <div class="product-grid">
+     <div class="product">
+      <img src="../asset/bc.jpg" alt="">
+      <p>Prism Flux1</p>
+     </div>
+     <div class="product">
+      <img src="../asset/cs.jpg" alt="">
+      <p>Prism Flux2</p>
+     </div>
+     <div class="product">
+      <img src="../asset/dn.jpg" alt="">
+      <p>Prism Flux3</p>
+     </div>
+     <div class="product">
+      <img src="../asset/ui.jpg" alt="">
+      <p>Prism Flux4</p>
+     </div>
+     <div class="product">
+      <img src="../asset/bc.jpg" alt="">
+      <p>Prism Flux5</p>
+     </div>
+     <div class="product">
+      <img src="../asset/cs.jpg" alt="">
+      <p>Prism Flux6</p>
+     </div>
+     <div class="product">
+      <img src="../asset/dn.jpg" alt="">
+      <p>Prism Flux7</p>
+     </div>
+     <div class="product">
+      <img src="../asset/ui.jpg" alt="">
+      <p>Prism Flux8</p>
+     </div>
+</div>
+
+</body>
+</html>

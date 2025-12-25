@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Layout</title>
+    <style>
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+   
+}
+/* navbar */
+.nav1{
+    display:flex;
+    font-size: large;
+    justify-content:space-between;
+    align-items:center;
+    background-color:black;
+    padding: 3rem;
+}
+.nav1 .logo{
+    color:white;
+    font-size:1rem;
+    font-weight:bold;
+
+}
+.nav1 .nav2 {
+    list-style:none;
+    display:flex;
+    gap:1.5rem;
+
+}
+.nav1 .nav2 a{
+    color:white;
+    text-decoration:none;
+    font-size:1rem;
+}
+.nav1 .nav2 a:hover{
+    text-decoration:underline;
+}
+/* cards section */
+.sec1{
+    display:flex;
+    gap:1.5rem;
+    padding:2rem;
+    flex-wrap:wrap;
+
+}
+.card{
+    background-color:black;
+    color: white;
+    padding:2rem;
+    flex:1 1 250px;
+    display:flex;
+    font-size: 1rem;
+    flex-direction:column;
+    justify-content:space-between;
+    border-radius:8px;
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+.card p{
+   font-size: 1rem;
+   padding: 30px;
+}
+img{
+    width: 100%;
+    object-fit: cover;
+}
+/* equal height for cards */
+.card-container{
+    align-items: stretch;
+
+}
+/* footer */
+.footer{
+    background-color: black;
+    color:white;
+    text-align:center;
+    padding:2rem;
+    margin-top:auto;
+
+}
+/* Responsive */
+@media(max-width:768px){
+    .nav1{
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+    .nav2{
+        flex-direction:column;
+        gap:1rem;
+        margin-top:1rem;
+    }
+    .sec1{
+        flex-direction: column;
+    }
+}
+
+
+
+    </style>
+</head>
+<body>
+   <!-- navbar  -->
+    <nav class="nav1">
+        <div class="logo">BEST LOGO</div>
+        <ul class="nav2">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICES</a></li>
+            <li><a href="#">CONTACT</a></li>
+            
+        </ul>
+    </nav>
+    <!-- cards section -->
+     <section class="sec1">
+        <div class="card">
+            <h3>Card 1</h3>
+            <img src="../asset/dn.jpg" alt="">
+            <p>This is some content for card 1</p>
+        </div>
+        <div class="card">
+            <h3>Card 2</h3>
+            <img src="../asset/bc.jpg" alt="">
+            <p>This is some content for card 2. IT has more text to equaL height</p>
+        </div>
+        <div class="card">
+            
+            <h3>Card 3</h3>
+            <img src="../asset/cs.jpg" alt="">
+            <p>This is some content for card 3</p>
+        </div>
+     </section>
+
+     <!-- Footer -->
+      <footer class="footer">
+        <p>&copy; 2025 Mywebsite, All Rights are Reserved.</p>
+      </footer>
+
+</body>
+</html>
